@@ -181,7 +181,7 @@ public abstract class Service<
         if (firewall) {
             if (isBinderCallBlocked(callingUid, descriptor, targetCode)) {
                 LOGGER.w("Firewall: Blocked transaction %s code %d from uid %d", descriptor, targetCode, callingUid);
-                throw new SecurityException("Binder Firewall: Transaction blocked by Shizuku+ policy");
+                throw new SecurityException("Binder Firewall: Transaction blocked by 白い熊 雫 policy");
             }
         }
 
